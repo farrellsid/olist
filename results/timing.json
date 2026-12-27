@@ -1,0 +1,125 @@
+{
+  "survey_rule": {
+    "n": 95824,
+    "exact_share": 0.9260310569377191,
+    "within1_share": 0.9745888295207881
+  },
+  "review_timing": {
+    "late_before_arrival_share": 0.7009873060648801,
+    "ontime_before_arrival_share": 0.0020124548595194707
+  },
+  "by_days_late": [
+    {
+      "days_late": -3,
+      "n": 1715,
+      "mean_score": 4.121865889212828,
+      "one_star_share": 0.080466472303207,
+      "sent_before_delivery_share": 0.0058309037900874635,
+      "answered_before_arrival_share": 0.003498542274052478
+    },
+    {
+      "days_late": -2,
+      "n": 1540,
+      "mean_score": 4.123376623376624,
+      "one_star_share": 0.08311688311688312,
+      "sent_before_delivery_share": 0.0025974025974025974,
+      "answered_before_arrival_share": 0.0025974025974025974
+    },
+    {
+      "days_late": -1,
+      "n": 1450,
+      "mean_score": 4.1579310344827585,
+      "one_star_share": 0.07448275862068965,
+      "sent_before_delivery_share": 0.006896551724137931,
+      "answered_before_arrival_share": 0.005517241379310344
+    },
+    {
+      "days_late": 0,
+      "n": 1280,
+      "mean_score": 4.03359375,
+      "one_star_share": 0.08515625,
+      "sent_before_delivery_share": 0.00625,
+      "answered_before_arrival_share": 0.00625
+    },
+    {
+      "days_late": 1,
+      "n": 820,
+      "mean_score": 3.731707317073171,
+      "one_star_share": 0.13048780487804879,
+      "sent_before_delivery_share": 0.007317073170731708,
+      "answered_before_arrival_share": 0.025609756097560974
+    },
+    {
+      "days_late": 2,
+      "n": 536,
+      "mean_score": 3.1791044776119404,
+      "one_star_share": 0.27425373134328357,
+      "sent_before_delivery_share": 0.05970149253731343,
+      "answered_before_arrival_share": 0.28544776119402987
+    },
+    {
+      "days_late": 3,
+      "n": 496,
+      "mean_score": 2.683467741935484,
+      "one_star_share": 0.4254032258064516,
+      "sent_before_delivery_share": 0.7016129032258065,
+      "answered_before_arrival_share": 0.4879032258064516
+    },
+    {
+      "days_late": 4,
+      "n": 436,
+      "mean_score": 2.4977064220183487,
+      "one_star_share": 0.481651376146789,
+      "sent_before_delivery_share": 0.8302752293577982,
+      "answered_before_arrival_share": 0.6077981651376146
+    },
+    {
+      "days_late": 5,
+      "n": 434,
+      "mean_score": 2.1889400921658986,
+      "one_star_share": 0.5529953917050692,
+      "sent_before_delivery_share": 0.868663594470046,
+      "answered_before_arrival_share": 0.7327188940092166
+    },
+    {
+      "days_late": 6,
+      "n": 407,
+      "mean_score": 1.8108108108108107,
+      "one_star_share": 0.6855036855036855,
+      "sent_before_delivery_share": 0.941031941031941,
+      "answered_before_arrival_share": 0.8525798525798526
+    },
+    {
+      "days_late": 7,
+      "n": 471,
+      "mean_score": 1.910828025477707,
+      "one_star_share": 0.6263269639065817,
+      "sent_before_delivery_share": 0.9830148619957537,
+      "answered_before_arrival_share": 0.8959660297239915
+    },
+    {
+      "days_late": 8,
+      "n": 330,
+      "mean_score": 1.709090909090909,
+      "one_star_share": 0.6878787878787879,
+      "sent_before_delivery_share": 0.996969696969697,
+      "answered_before_arrival_share": 0.9454545454545454
+    },
+    {
+      "days_late": 9,
+      "n": 219,
+      "mean_score": 1.6666666666666667,
+      "one_star_share": 0.7214611872146118,
+      "sent_before_delivery_share": 1.0,
+      "answered_before_arrival_share": 0.9406392694063926
+    },
+    {
+      "days_late": 10,
+      "n": 207,
+      "mean_score": 1.5797101449275361,
+      "one_star_share": 0.7246376811594203,
+      "sent_before_delivery_share": 1.0,
+      "answered_before_arrival_share": 0.9565217391304348
+    }
+  ]
+}

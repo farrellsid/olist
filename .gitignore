@@ -1,0 +1,21 @@
+# Everything large lives on E:/career-projects/olist (see olist/paths.py).
+# D: has under 2 GB free: no venvs, datasets, caches, parquet builds or node_modules here.
+/data/
+*.duckdb
+*.duckdb.wal
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# raw Olist files are never committed (CC BY-NC-SA: republish only minimal derived tables)
+olist_*_dataset.csv
+product_category_name_translation.csv
+# secrets (none are needed: no API keys in this project)
+.env
+.env.*
+# Local run artifacts, never committed
+runtime/
+evidence/

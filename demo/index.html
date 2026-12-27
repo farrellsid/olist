@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a late delivery costs (Olist, 2016-2018)</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="page-header">
+  <p class="eyebrow">A marketplace delivery-promise case study</p>
+  <h1>A marketplace promises a delivery date and shows buyers a seller's star rating. This is
+    what one day of lateness costs, and who pays for it.</h1>
+</header>
+
+<main>
+
+  <section id="card-damage" class="card" aria-labelledby="card-damage-title">
+    <h2 id="card-damage-title">1. What one day late costs</h2>
+    <p class="card-lede">An order that arrives on the promised day loses nothing. Each day after
+      that costs about a third of a star, and by day 3 late, almost half the reviews are one
+      star.</p>
+    <div class="chart" aria-label="Average review score by days late, promised day marked"></div>
+    <p class="card-footnote">Average review score by days late (negative = delivered early).
+      Source: <code>damage_curve</code>, 95,824 delivered and reviewed orders, 2016-2018.</p>
+  </section>
+
+  <section id="card-fault" class="card" aria-labelledby="card-fault-title">
+    <h2 id="card-fault-title">2. Whose fault?</h2>
+    <p class="card-lede">In most late orders the seller handed the parcel to the carrier on
+      time. Buyers rate those orders the same as any other late order.</p>
+
+    <p id="before-arrival-line" class="card-stat"></p>
+
+    <div class="controls">
+      <label class="toggle-row">
+        <input type="checkbox" id="fault-toggle">
+        count late reviews the seller couldn't prevent: on / off
+      </label>
+      <label class="select-row">
+        fault rule:
+        <select id="fault-def">
+          <option value="strict">strict (handover a day early)</option>
+          <option value="default" selected>default (handover by the deadline)</option>
+          <option value="lenient">lenient (handover a day late, still counted on time)</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="chart" aria-label="Seller rating histogram, raw vs adjusted"></div>
+    <p id="fault-counter" class="card-stat card-stat-big"></p>
+    <p class="card-footnote">Sellers with at least 30 reviewed orders. Source:
+      <code>seller_rating_recompute</code>, <code>late_fault</code>.</p>
+  </section>
+
+  <section id="card-padding" class="card" aria-labelledby="card-padding-title">
+    <h2 id="card-padding-title">3. Padding the promise, by state</h2>
+    <p class="card-lede">Pick a state and add days to its delivery promise. You'll see the late
+      share today, how many stars the extra days would likely save, and how much a star would
+      have to be worth for the padding to pay for itself.</p>
+
+    <div class="controls">
+      <label class="select-row">
+        state:
+        <select id="padding-state"></select>
+      </label>
+      <label class="toggle-row">
+        <input type="checkbox" id="padding-hlm">
+        show a high-lateness month instead (Nov 2017, Feb-Mar 2018)
+      </label>
+      <label class="slider-row">
+        extra promised days: <output id="padding-k-label">0</output>
+        <input type="range" id="padding-k" min="0" max="4" step="1" value="0">
+      </label>
+    </div>
+
+    <p id="padding-too-few" class="card-note" hidden>Too few orders in this state and month to
+      show a reliable number.</p>
+    <p id="padding-late-share" class="card-stat"></p>
+    <p id="padding-stars-saved" class="card-stat card-stat-big"></p>
+
+    <div class="breakeven">
+      <p class="card-footnote">Break-even: one more promised day pays only if one star of
+        average review is worth more than a given share of sales. Nothing here measures what a
+        star is worth, so the numbers below are illustrative. They come from one published
+        retail study, not from Olist.</p>
+      <ul id="padding-breakeven" class="breakeven-list"></ul>
+    </div>
+    <p class="card-footnote">Source: <code>padding_whatif</code>.</p>
+  </section>
+
+</main>
+
+<section id="how-we-know" aria-labelledby="how-we-know-title">
+  <h2 id="how-we-know-title">How we know</h2>
+  <p class="hwk-intro">This part is for readers who want to check the method behind the cards
+    above. It goes through the survey-timing rule, why the order counts shift right at the
+    cutoff, the day-by-day slope estimate and how it holds up under a stricter test, three
+    placebo checks, the fault-rule sensitivity, and a couple of plainer baseline
+    comparisons.</p>
+
+  <article class="hwk-block">
+    <h3>The survey-send rule</h3>
+    <p id="hwk-send-rule" class="hwk-text"></p>
+  </article>
+
+  <article class="hwk-block">
+    <h3>Why order counts drop at the cutoff</h3>
+    <p id="hwk-density" class="hwk-text"></p>
+    <table class="hwk-table" aria-label="Order counts by days late">
+      <thead><tr><th>days late</th><th>orders</th></tr></thead>
+      <tbody id="hwk-density-table"></tbody>
+    </table>
+  </article>
+
+  <article class="hwk-block">
+    <h3>The day-by-day slope, and how honest the confidence interval is</h3>
+    <p class="hwk-text">The headline number is a change in slope. There is no step at the
+      promise date itself: the jump estimate is close to zero and its interval includes zero. I
+      estimate the slope change separately at three window widths (3, 5 and 7 days on each
+      side), with and without a "donut" that drops the two days closest to the cutoff (days 0
+      and +1) as a stricter check. The intervals below allow for bounded curvature, so they are
+      wider than intervals that assume the local fit is exactly right.</p>
+    <table class="hwk-table" aria-label="Kink estimate by window and donut">
+      <thead><tr><th>window</th><th>donut</th><th>stars/day change</th><th>interval</th><th>zero?</th></tr></thead>
+      <tbody id="hwk-kink-table"></tbody>
+    </table>
+    <p id="hwk-kink-headline" class="hwk-text"></p>
+    <p id="hwk-donut-sentence" class="hwk-callout"></p>
+    <p id="hwk-kink-prior" class="hwk-text"></p>
+  </article>
+
+  <article class="hwk-block">
+    <h3>Placebo checks</h3>
+    <p class="hwk-text">The same slope-change test, run at three fake cutoffs on the on-time
+      side only, where there is no real promise date to break at. If the method works, none of
+      the three should find anything, and none of them does.</p>
+    <table class="hwk-table" aria-label="Placebo kink checks">
+      <thead><tr><th>fake cutoff</th><th>stars/day change</th><th>interval</th><th>zero?</th></tr></thead>
+      <tbody id="hwk-placebo-table"></tbody>
+    </table>
+  </article>
+
+  <article class="hwk-block">
+    <h3>The fault rule, three ways</h3>
+    <p class="hwk-text">"Carrier-side" has one free parameter: how much grace the seller's
+      handover deadline gets. All three versions are reported together, so the result doesn't
+      rest on one choice.</p>
+    <table class="hwk-table" aria-label="Fault definition sensitivity">
+      <thead><tr><th>rule</th><th>carrier-side share</th><th>sellers cleared / below 4.0</th><th>1-star reviews on carrier-side orders</th></tr></thead>
+      <tbody id="hwk-fault-table"></tbody>
+    </table>
+    <p id="hwk-fault-guardrail" class="hwk-text"></p>
+  </article>
+
+  <article class="hwk-block">
+    <h3>Plainer baselines</h3>
+    <p id="hwk-naive" class="hwk-text"></p>
+    <p id="hwk-ols" class="hwk-text"></p>
+    <p id="hwk-balance" class="hwk-text"></p>
+  </article>
+
+  <p class="hwk-limits">This is descriptive, on one marketplace's 2016-2018 Brazilian data. It
+    does not establish what would happen if the promise or the policy changed.</p>
+</section>
+
+<section id="sql-panel" aria-labelledby="sql-panel-title">
+  <h2 id="sql-panel-title">Run the SQL yourself</h2>
+  <p>The numbers above come from plain SQL over the same minimal order table, and here you can
+    run it yourself in your browser with DuckDB-WASM. Nothing is uploaded anywhere. Loading the
+    engine takes one click and a few MB, and nothing downloads until you press the button. Until
+    then, each query below shows the result already recorded from the same file.</p>
+  <button id="sql-panel-button" type="button">Load the SQL panel</button>
+  <p id="sql-panel-status" class="card-note"></p>
+  <div id="sql-panel-queries"></div>
+</section>
+
+<footer class="page-footer">
+  <p>Data: Brazilian E-Commerce Public Dataset by Olist (Kaggle, olistbr/brazilian-ecommerce), CC BY-NC-SA 4.0. Derived tables are shared under the same licence. Not affiliated with or endorsed by Olist.</p>
+  <p>Descriptive, 2016-2018 Brazilian marketplace data. Licence:
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+  <p><a href="../docs/memo.md">Read the two-page memo</a></p>
+</footer>
+
+<p id="app-error" class="app-error" hidden>This demo could not load its data file
+  (<code>demo/data/cards.js</code>). If you downloaded this page, keep <code>index.html</code>
+  inside the <code>demo/</code> folder rather than moving it on its own.</p>
+
+<script src="data/cards.js"></script>
+<script src="data/panel_queries.js"></script>
+<script src="js/svg.js"></script>
+<script src="js/card-damage.js"></script>
+<script src="js/card-fault.js"></script>
+<script src="js/card-padding.js"></script>
+<script src="js/how-we-know.js"></script>
+<script src="js/sqlpanel.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

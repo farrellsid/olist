@@ -1,0 +1,163 @@
+{
+  "eligibility": {
+    "definition": "orders still undelivered when the survey rule would fire at promised + 2 days; in this data that is days_late >= 3",
+    "predicate": "days_late >= 3",
+    "source_view": "analysis_orders (contract D3, 95,824 delivered reviewed orders)",
+    "note": "An order delivered on day +2 is already in the buyer's hands before the promised + 2 trigger, so it keeps the current timing and is not eligible."
+  },
+  "by_year": [
+    {
+      "purchase_year": "2016",
+      "first_month": "2016-09",
+      "last_month": "2016-12",
+      "n_months": 3,
+      "n_orders": 264,
+      "n_eligible": 2,
+      "eligible_share": 0.007575757575757576,
+      "full_year": false
+    },
+    {
+      "purchase_year": "2017",
+      "first_month": "2017-01",
+      "last_month": "2017-12",
+      "n_months": 12,
+      "n_orders": 43098,
+      "n_eligible": 1863,
+      "eligible_share": 0.04322706390087707,
+      "full_year": true
+    },
+    {
+      "purchase_year": "2018",
+      "first_month": "2018-01",
+      "last_month": "2018-08",
+      "n_months": 8,
+      "n_orders": 52462,
+      "n_eligible": 3160,
+      "eligible_share": 0.06023407418703061,
+      "full_year": false
+    }
+  ],
+  "sizing_year": {
+    "year": "2017",
+    "why": "2017 is the only full twelve months of orders in this data (2016 is three sparse months, 2018's orders stop in August), so the rate of eligible orders per month and every duration below are measured on 2017 alone.",
+    "months": 12,
+    "eligible_orders": 1863,
+    "eligible_orders_per_month": 155.25,
+    "mean_score": 2.001610305958132,
+    "sd_score": 1.4669643881689196,
+    "one_star_share": 0.6162104133118625,
+    "answered_before_arrival_share": 0.8539989264626946,
+    "mean_days_late": 14.41760601180891,
+    "rate_check": {
+      "eligible_per_month_by_year": {
+        "2016": 0.6666666666666666,
+        "2017": 155.25,
+        "2018": 395.0
+      },
+      "note": "The partial years are shown only as a rate check. 2018's eight months run at a higher rate than 2017's twelve, both because Olist grew and because two of the three high-lateness months (contract D9) fall in it, so sizing on 2017 gives the longer, more cautious duration."
+    }
+  },
+  "all_months": {
+    "window": "every month in the data, 2016-09 to 2018-10",
+    "eligible_orders": 5025,
+    "mean_score": 1.9351243781094527,
+    "sd_score": 1.4152582524160677,
+    "one_star_share": 0.6322388059701493,
+    "answered_before_arrival_share": 0.8555223880597015,
+    "note": "Reported so the reader can see the 2017 SD is not a special year; the sizing uses 2017 because only its enrolment rate is a full-year rate."
+  },
+  "design": {
+    "unit": "order",
+    "alpha": 0.05,
+    "power": 0.8,
+    "test": "two-sided two-sample z test on means, equal arms (olist.power)",
+    "allocation": "50/50",
+    "sd_source": "SD of review_score among 2017 eligible orders",
+    "primary_metric": "mean review score",
+    "secondary_metric": "share of 1-star reviews"
+  },
+  "mde_by_duration": [
+    {
+      "months": 6,
+      "eligible_orders": 931.5,
+      "n_per_arm": 465,
+      "mde_stars": 0.26953299043982337,
+      "effects_detectable_stars": [
+        0.3
+      ]
+    },
+    {
+      "months": 12,
+      "eligible_orders": 1863.0,
+      "n_per_arm": 931,
+      "mde_stars": 0.19048622086208997,
+      "effects_detectable_stars": [
+        0.2,
+        0.3
+      ]
+    }
+  ],
+  "n_per_arm_by_effect": [
+    {
+      "effect_stars": 0.2,
+      "n_per_arm": 845,
+      "n_total": 1690,
+      "months_of_eligible_orders": 10.885668276972625
+    },
+    {
+      "effect_stars": 0.3,
+      "n_per_arm": 376,
+      "n_total": 752,
+      "months_of_eligible_orders": 4.843800322061192
+    }
+  ],
+  "one_star_share_sizing": {
+    "p0": 0.6162104133118625,
+    "p0_source": "1-star share among 2017 eligible orders",
+    "rows": [
+      {
+        "effect": "-3 pp (absolute)",
+        "p0": 0.6162104133118625,
+        "p1": 0.5862104133118625,
+        "n_per_arm": 4181,
+        "n_total": 8362,
+        "months_of_eligible_orders": 53.86151368760064
+      },
+      {
+        "effect": "-5 pp (absolute)",
+        "p0": 0.6162104133118625,
+        "p1": 0.5662104133118625,
+        "n_per_arm": 1517,
+        "n_total": 3034,
+        "months_of_eligible_orders": 19.5426731078905
+      },
+      {
+        "effect": "-10 % (relative)",
+        "p0": 0.6162104133118625,
+        "p1": 0.5545893719806763,
+        "n_per_arm": 1003,
+        "n_total": 2006,
+        "months_of_eligible_orders": 12.92109500805153
+      }
+    ]
+  },
+  "context": {
+    "n_eligible": 5025,
+    "n_late_not_eligible": 1356,
+    "before_arrival_eligible": 0.8555223880597015,
+    "before_arrival_late_not_eligible": 0.12831858407079647,
+    "before_arrival_on_time": 0.0020124548595194707,
+    "mean_score_eligible": 1.9351243781094527,
+    "mean_score_on_time": 4.290386055923885
+  },
+  "guardrails": {
+    "response_rate": "Cannot be estimated from this data: Olist's public tables hold only surveys that were answered, so there is no denominator of surveys sent. The experiment must log sends to measure it.",
+    "time_to_response": "Measurable in principle (sent_date to answer_ts) but the send date is date-only here, so this data gives it to the day at best. The experiment should log send timestamps."
+  },
+  "limits": [
+    "Not run. This is a proposal; nothing here reports an experimental result.",
+    "The eligible counts are 2016-2018 Olist volumes. A live test would re-derive the enrolment rate on current volume before committing to a duration.",
+    "Review scores are integers 1-5, so the mean-difference calculation is a normal approximation; the 1-star-share row is the proportion version of the same test.",
+    "Treating each order as an independent unit ignores repeat customers and sellers; repeat customers are about 3 % of this data, so the effect on the variance is small, but a live test should cluster or randomise at the customer level."
+  ]
+}

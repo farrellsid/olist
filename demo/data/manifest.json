@@ -1,0 +1,13 @@
+{
+  "licence": "CC BY-NC-SA 4.0",
+  "source_sha256": "7514cbc7da393e192891b92542ee2c9c344ed6914639184242c086d90e944570",
+  "files": [
+    "ATTRIBUTION.txt",
+    "cards.js",
+    "cards.json",
+    "orders.parquet",
+    "panel_queries.js",
+    "panel_queries.json"
+  ],
+  "built_at": "2026-12-26T18:26:40.449984+00:00"
+}

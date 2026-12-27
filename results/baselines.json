@@ -1,0 +1,366 @@
+{
+  "naive": {
+    "on_time": {
+      "mean_score": 4.290386055923885,
+      "n": 89443
+    },
+    "late": {
+      "mean_score": 2.270490518727472,
+      "n": 6381
+    },
+    "gap": 2.0198955371964127,
+    "note": "Naive mean review score, on-time vs late orders, no adjustment of any kind (the Kaggle-notebook number)."
+  },
+  "ols_fe": {
+    "note": "OLS of review_score on distance_km (and its square), customer_state fixed effects and main_category fixed effects, plus a lateness regressor: is_late (0/1) first, then late_days = GREATEST(days_late, 0) so the per-day dose shows. HC1 (heteroskedasticity-consistent) standard errors. Not causal: distance and the FE are controls, not an identification strategy.",
+    "is_late": {
+      "n": 92746,
+      "n_dropped": 3078,
+      "dropped_reason": "NULL distance_km (multi-seller orders) or NULL main_category (unknown category)",
+      "n_state_fe": 27,
+      "n_category_fe": 71,
+      "coef": {
+        "intercept": 4.140689932799916,
+        "is_late": -2.0104808247886123,
+        "distance_km": -0.00014299335512081804,
+        "distance_km_sq": 3.052472236086956e-08
+      },
+      "se_hc1": {
+        "intercept": 0.017865532955102573,
+        "is_late": 0.019990168611139177,
+        "distance_km": 2.4064932095226593e-05,
+        "distance_km_sq": 1.0106969088401023e-08
+      },
+      "r2": 0.17102115694639208
+    },
+    "late_days": {
+      "n": 92746,
+      "n_dropped": 3078,
+      "dropped_reason": "NULL distance_km (multi-seller orders) or NULL main_category (unknown category)",
+      "n_state_fe": 27,
+      "n_category_fe": 71,
+      "coef": {
+        "intercept": 4.201301648837448,
+        "late_days": -0.07276285261131654,
+        "distance_km": -0.0001233976306718403,
+        "distance_km_sq": 1.580656136535019e-08
+      },
+      "se_hc1": {
+        "intercept": 0.018698278426524925,
+        "late_days": 0.004373423230174841,
+        "distance_km": 2.57276241274584e-05,
+        "distance_km_sq": 1.1467557317131306e-08
+      },
+      "r2": 0.08493723954243981
+    }
+  },
+  "balance": {
+    "window": "days_late in [-2, 3] (h = 3 support, contract D11)",
+    "top5_categories": [
+      "bed_bath_table",
+      "health_beauty",
+      "sports_leisure",
+      "computers_accessories",
+      "furniture_decor"
+    ],
+    "covariates": {
+      "distance_km": {
+        "M_rot": 4.856989357718277,
+        "M_left": 4.856989357718277,
+        "M_right": 1.3995194592486655,
+        "kink": {
+          "est": -35.2690670722159,
+          "se": 24.552065761511294,
+          "bias": 14.581161877535076,
+          "lo": -90.757863122845,
+          "hi": 20.2197289784132,
+          "n": 6065
+        },
+        "jump": {
+          "est": 19.429500369229114,
+          "se": 37.229237872012334,
+          "bias": 9.434322587277746,
+          "lo": -55.82241752555554,
+          "hi": 94.68141826401377,
+          "n": 6065
+        }
+      },
+      "freight_total": {
+        "M_rot": 0.060051515277755096,
+        "M_left": 0.060051515277755096,
+        "M_right": 0.020240485887457693,
+        "kink": {
+          "est": -0.85981941200482,
+          "se": 0.8455885592588032,
+          "bias": 0.18032445675531594,
+          "lo": -2.5541562344822504,
+          "hi": 0.8345174104726102,
+          "n": 6122
+        },
+        "jump": {
+          "est": 2.405064839892818,
+          "se": 1.2568174468376756,
+          "bias": 0.11673345994689263,
+          "lo": -0.06884147247025574,
+          "hi": 4.878971152255891,
+          "n": 6122
+        }
+      },
+      "price_total": {
+        "M_rot": 0.4309689711077649,
+        "M_left": 0.19168749534048324,
+        "M_right": 0.4309689711077649,
+        "kink": {
+          "est": -12.590754009531201,
+          "se": 7.398964440066671,
+          "bias": 1.2941263052889669,
+          "lo": -27.31162178435043,
+          "hi": 2.1301137652880247,
+          "n": 6122
+        },
+        "jump": {
+          "est": 7.729767078898939,
+          "se": 11.707513995552556,
+          "bias": 0.8377556984943825,
+          "lo": -15.275168576359157,
+          "hi": 30.734702734157032,
+          "n": 6122
+        }
+      },
+      "promised_days": {
+        "M_rot": 0.09502695282711593,
+        "M_left": 0.09502695282711593,
+        "M_right": 0.0019800619501044725,
+        "kink": {
+          "est": -0.6849443066633134,
+          "se": 0.31880644706813527,
+          "bias": 0.28534972958476357,
+          "lo": -1.4955924659933593,
+          "hi": 0.12570385266673234,
+          "n": 6122
+        },
+        "jump": {
+          "est": 1.6377026131947545,
+          "se": 0.4841197380438217,
+          "bias": 0.18472181660049655,
+          "lo": 0.623696238161455,
+          "hi": 2.6517089882280542,
+          "n": 6122
+        }
+      },
+      "sp_share": {
+        "M_rot": 0.0042213275296221625,
+        "M_left": 0.0042213275296221625,
+        "M_right": 8.053659344362668e-05,
+        "kink": {
+          "est": 0.04338697438375976,
+          "se": 0.01883548714831301,
+          "bias": 0.01267592649485318,
+          "lo": -0.0005166114424086307,
+          "hi": 0.08729056020992815,
+          "n": 6122
+        },
+        "jump": {
+          "est": -0.05102104527734226,
+          "se": 0.028295642335425336,
+          "bias": 0.0082057907418766,
+          "lo": -0.10873470555262452,
+          "hi": 0.006692614997939987,
+          "n": 6122
+        }
+      },
+      "category_share_bed_bath_table": {
+        "M_rot": 0.0004055136686451563,
+        "M_left": 0.00010072958179691341,
+        "M_right": 0.0004055136686451563,
+        "kink": {
+          "est": -0.010618326545282903,
+          "se": 0.011507343096235212,
+          "bias": 0.0012176883741746374,
+          "lo": -0.03329802648290306,
+          "hi": 0.012061373392337257,
+          "n": 6122
+        },
+        "jump": {
+          "est": 0.021563991124599346,
+          "se": 0.017589800567628322,
+          "bias": 0.0007882734245382466,
+          "lo": -0.012945976060185108,
+          "hi": 0.0560739583093838,
+          "n": 6122
+        }
+      },
+      "category_share_health_beauty": {
+        "M_rot": 0.0012954943872383884,
+        "M_left": 0.00021777029554999935,
+        "M_right": 0.0012954943872383884,
+        "kink": {
+          "est": -0.002007776463896028,
+          "se": 0.011065362260714176,
+          "bias": 0.0038901486586610623,
+          "lo": -0.024970979416785784,
+          "hi": 0.020955426488993727,
+          "n": 6122
+        },
+        "jump": {
+          "est": -0.018526672865689826,
+          "se": 0.016580192797836405,
+          "bias": 0.0025182968567012314,
+          "lo": -0.05139470797309467,
+          "hi": 0.01434136224171502,
+          "n": 6122
+        }
+      },
+      "category_share_sports_leisure": {
+        "M_rot": 0.00019562836725581494,
+        "M_left": 0.00019562836725581494,
+        "M_right": 0.00013790422855602686,
+        "kink": {
+          "est": 0.02776254486814849,
+          "se": 0.009700760926627458,
+          "bias": 0.0005874386164640508,
+          "lo": 0.008714591944316626,
+          "hi": 0.046810497791980356,
+          "n": 6122
+        },
+        "jump": {
+          "est": -0.024725723001612156,
+          "se": 0.013644149571613364,
+          "bias": 0.0003802797659294363,
+          "lo": -0.05147814832395353,
+          "hi": 0.0020267023207292192,
+          "n": 6122
+        }
+      },
+      "category_share_computers_accessories": {
+        "M_rot": 0.00029793938189462757,
+        "M_left": 0.00026732439174200796,
+        "M_right": 0.00029793938189462757,
+        "kink": {
+          "est": 0.0096296125006114,
+          "se": 0.009699726375494464,
+          "bias": 0.0008946611411496719,
+          "lo": -0.009462100932437297,
+          "hi": 0.0287213259336601,
+          "n": 6122
+        },
+        "jump": {
+          "est": -0.003924361368523678,
+          "se": 0.014318309709459952,
+          "bias": 0.0005791609877308431,
+          "lo": -0.03201067557606541,
+          "hi": 0.024161952839018057,
+          "n": 6122
+        }
+      },
+      "category_share_furniture_decor": {
+        "M_rot": 4.909897540462938e-05,
+        "M_left": 1.4205023141833763e-05,
+        "M_right": 4.909897540462938e-05,
+        "kink": {
+          "est": -0.011623803319788212,
+          "se": 0.009732264263705357,
+          "bias": 0.00014743584780719276,
+          "lo": -0.030700879390338894,
+          "hi": 0.00745327275076247,
+          "n": 6122
+        },
+        "jump": {
+          "est": 0.008372918669801456,
+          "se": 0.014801441822145111,
+          "bias": 9.544294181953622e-05,
+          "lo": -0.02063797732827169,
+          "hi": 0.0373838146678746,
+          "n": 6122
+        }
+      }
+    },
+    "note": "A kink design's balance check is \"no kink, and no jump, in the covariates\": if orders just before and just after the promise differ in distance, freight, price, promised length or composition, the change in slope at the cutoff could be picking up a difference in who is in each group rather than a day of waiting. Each covariate gets its own rule-of-thumb M (contract D11); every covariate is reported, none is used to filter the sample."
+  },
+  "density": {
+    "counts": [
+      {
+        "days_late": -7,
+        "n": 4815
+      },
+      {
+        "days_late": -6,
+        "n": 3603
+      },
+      {
+        "days_late": -5,
+        "n": 2208
+      },
+      {
+        "days_late": -4,
+        "n": 1903
+      },
+      {
+        "days_late": -3,
+        "n": 1715
+      },
+      {
+        "days_late": -2,
+        "n": 1540
+      },
+      {
+        "days_late": -1,
+        "n": 1450
+      },
+      {
+        "days_late": 0,
+        "n": 1280
+      },
+      {
+        "days_late": 1,
+        "n": 820
+      },
+      {
+        "days_late": 2,
+        "n": 536
+      },
+      {
+        "days_late": 3,
+        "n": 496
+      },
+      {
+        "days_late": 4,
+        "n": 436
+      },
+      {
+        "days_late": 5,
+        "n": 434
+      },
+      {
+        "days_late": 6,
+        "n": 407
+      },
+      {
+        "days_late": 7,
+        "n": 471
+      }
+    ],
+    "ratio_day1_over_day0": 0.640625,
+    "ratio_day0_over_day_minus1": 0.8827586206896552,
+    "note": "Hypotheses, not findings, for any drop in order counts across the cutoff: carrier due-date prioritisation (an order due \"today\" may get pushed to be delivered on day 0 rather than slip to day 1), or a recording effect once an order is already late (the delivered timestamp may be captured differently)."
+  },
+  "piecewise": {
+    "days_1_3": {
+      "slope": -0.5262406871286842,
+      "n": 1852
+    },
+    "days_4_6": {
+      "slope": -0.34304201102568743,
+      "n": 1277
+    },
+    "days_7_14": {
+      "slope": -0.03160911667763812,
+      "n": 1917
+    },
+    "days_neg10_0": {
+      "slope": -0.025268742144005995,
+      "n": 32538
+    },
+    "note": "OLS slope of review_score on days_late (order level, DuckDB regr_slope). Contract D8: the damage curve is concave, so the headline uses days 1-3, where most of the money is."
+  }
+}

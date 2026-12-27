@@ -1,0 +1,1071 @@
+{
+  "sample": {
+    "n": 95824,
+    "source": "slope_inputs (contract D3 via analysis_orders)",
+    "min_late_n": 200,
+    "kink_h": 5
+  },
+  "M_rot": {
+    "M": 0.04830501060489034,
+    "left": 0.0023658476825996477,
+    "right": 0.04830501060489034,
+    "window_days": 14,
+    "note": "Computed once on the whole sample (contract D11), the same way as olist.kink.build()'s M_rot; used for every group's h=5 kink below so every group's honest CI rests on the same curvature bound and groups stay comparable. Not recomputed per group."
+  },
+  "method_note": "This is a descriptive map of where the slope is steeper or flatter across states, categories and distance bands, not a battery of hypothesis tests: no correction for the number of groups compared is attempted or implied, and no single group's interval should be read as 'significant' on its own.",
+  "by_state": [
+    {
+      "group_value": "AC",
+      "n": 80,
+      "n_late": 3,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "AL",
+      "n": 394,
+      "n_late": 82,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "AM",
+      "n": 144,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "AP",
+      "n": 66,
+      "n_late": 2,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "BA",
+      "n": 3229,
+      "n_late": 384,
+      "ols_late_slope": {
+        "est": -0.30135974932710125,
+        "n": 202,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.029108225389653672,
+        "n": 942,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.49311496096327795,
+        "se": 0.11533134561852126,
+        "bias": 0.21505745601959333,
+        "lo": -0.8978756421253442,
+        "hi": -0.08835427980121174,
+        "n": 435
+      }
+    },
+    {
+      "group_value": "CE",
+      "n": 1273,
+      "n_late": 174,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "DF",
+      "n": 2070,
+      "n_late": 118,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "ES",
+      "n": 1969,
+      "n_late": 205,
+      "ols_late_slope": {
+        "est": -0.2933179792420663,
+        "n": 121,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.03427650912620314,
+        "n": 649,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.424131864463472,
+        "se": 0.15413194680778258,
+        "bias": 0.21672291641730307,
+        "lo": -0.8943854814266066,
+        "hi": 0.046121752499662494,
+        "n": 254
+      }
+    },
+    {
+      "group_value": "GO",
+      "n": 1946,
+      "n_late": 124,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "MA",
+      "n": 712,
+      "n_late": 122,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "MG",
+      "n": 11285,
+      "n_late": 505,
+      "ols_late_slope": {
+        "est": -0.3653027213305584,
+        "n": 329,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.03455945223586115,
+        "n": 3115,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.48161542976067684,
+        "se": 0.08684863432976202,
+        "bias": 0.2134162833092477,
+        "lo": -0.837885004265743,
+        "hi": -0.1253458552556107,
+        "n": 902
+      }
+    },
+    {
+      "group_value": "MS",
+      "n": 699,
+      "n_late": 68,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "MT",
+      "n": 879,
+      "n_late": 51,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "PA",
+      "n": 933,
+      "n_late": 100,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "PB",
+      "n": 512,
+      "n_late": 52,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "PE",
+      "n": 1579,
+      "n_late": 149,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "PI",
+      "n": 471,
+      "n_late": 65,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "PR",
+      "n": 4900,
+      "n_late": 194,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "RJ",
+      "n": 12211,
+      "n_late": 1456,
+      "ols_late_slope": {
+        "est": -0.2976779631767972,
+        "n": 611,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.030239200897835865,
+        "n": 3391,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.41652320113954944,
+        "se": 0.0743513191278201,
+        "bias": 0.21280071701637002,
+        "lo": -0.7516209550920028,
+        "hi": -0.0814254471870961,
+        "n": 1367
+      }
+    },
+    {
+      "group_value": "RN",
+      "n": 471,
+      "n_late": 43,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "RO",
+      "n": 242,
+      "n_late": 7,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "RR",
+      "n": 41,
+      "n_late": 5,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "RS",
+      "n": 5326,
+      "n_late": 321,
+      "ols_late_slope": {
+        "est": -0.3228205415260607,
+        "n": 165,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.02192602850383708,
+        "n": 1295,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.3759969288834683,
+        "se": 0.1350413710061382,
+        "bias": 0.21308655044604619,
+        "lo": -0.8112078031839416,
+        "hi": 0.059213945417004976,
+        "n": 444
+      }
+    },
+    {
+      "group_value": "SC",
+      "n": 3519,
+      "n_late": 284,
+      "ols_late_slope": {
+        "est": -0.2570821529745043,
+        "n": 177,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.035915722171394625,
+        "n": 1147,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.34504922932062276,
+        "se": 0.11524493072608764,
+        "bias": 0.21378473833880735,
+        "lo": -0.7483950577667278,
+        "hi": 0.058296599125482185,
+        "n": 431
+      }
+    },
+    {
+      "group_value": "SE",
+      "n": 334,
+      "n_late": 50,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "SP",
+      "n": 40266,
+      "n_late": 1786,
+      "ols_late_slope": {
+        "est": -0.33851750146000814,
+        "n": 1244,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.019542695729453153,
+        "n": 17044,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.41753159088881076,
+        "se": 0.042907722872901136,
+        "bias": 0.21669629267926793,
+        "lo": -0.7048048071597987,
+        "hi": -0.13025837461782286,
+        "n": 4906
+      }
+    },
+    {
+      "group_value": "TO",
+      "n": 273,
+      "n_late": 27,
+      "note": "too few late orders"
+    }
+  ],
+  "by_category": [
+    {
+      "group_value": "agro_industry_and_commerce",
+      "n": 177,
+      "n_late": 7,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "air_conditioning",
+      "n": 241,
+      "n_late": 9,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "art",
+      "n": 191,
+      "n_late": 12,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "arts_and_craftmanship",
+      "n": 22,
+      "n_late": 1,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "audio",
+      "n": 341,
+      "n_late": 40,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "auto",
+      "n": 3774,
+      "n_late": 273,
+      "ols_late_slope": {
+        "est": -0.4100837756041931,
+        "n": 151,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.016452706949158086,
+        "n": 1325,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.6046694604546552,
+        "se": 0.12521158313332292,
+        "bias": 0.21114642148127255,
+        "lo": -1.0217709263720876,
+        "hi": -0.1875679945372229,
+        "n": 445
+      }
+    },
+    {
+      "group_value": "baby",
+      "n": 2739,
+      "n_late": 218,
+      "ols_late_slope": {
+        "est": -0.21867940655717694,
+        "n": 117,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.0117492798957913,
+        "n": 956,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.2923574207380826,
+        "se": 0.16424132952525985,
+        "bias": 0.22188248658271176,
+        "lo": -0.7844038521530281,
+        "hi": 0.199689010676863,
+        "n": 304
+      }
+    },
+    {
+      "group_value": "bed_bath_table",
+      "n": 9090,
+      "n_late": 666,
+      "ols_late_slope": {
+        "est": -0.29708580679978397,
+        "n": 361,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.018406699533965586,
+        "n": 3220,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.44204774539636404,
+        "se": 0.08611909947274438,
+        "bias": 0.21895404310514877,
+        "lo": -0.8026551016261461,
+        "hi": -0.08144038916658208,
+        "n": 1067
+      }
+    },
+    {
+      "group_value": "books_general_interest",
+      "n": 488,
+      "n_late": 31,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "books_imported",
+      "n": 50,
+      "n_late": 2,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "books_technical",
+      "n": 253,
+      "n_late": 21,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "cds_dvds_musicals",
+      "n": 12,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "christmas_supplies",
+      "n": 122,
+      "n_late": 9,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "cine_photo",
+      "n": 62,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "computers",
+      "n": 174,
+      "n_late": 8,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "computers_accessories",
+      "n": 6480,
+      "n_late": 407,
+      "ols_late_slope": {
+        "est": -0.3630596684103201,
+        "n": 229,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.03551445843604469,
+        "n": 2075,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.2982732730673847,
+        "se": 0.10839589889889177,
+        "bias": 0.21428878551705485,
+        "lo": -0.6908574573858539,
+        "hi": 0.09431091125108448,
+        "n": 716
+      }
+    },
+    {
+      "group_value": "consoles_games",
+      "n": 1004,
+      "n_late": 59,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "construction_tools_construction",
+      "n": 719,
+      "n_late": 52,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "construction_tools_lights",
+      "n": 227,
+      "n_late": 15,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "construction_tools_safety",
+      "n": 153,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "cool_stuff",
+      "n": 3502,
+      "n_late": 204,
+      "ols_late_slope": {
+        "est": -0.29316277678037106,
+        "n": 116,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.0321772439215467,
+        "n": 1092,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.49833323565065507,
+        "se": 0.13702402843893885,
+        "bias": 0.218498899877173,
+        "lo": -0.9422174943269941,
+        "hi": -0.054448976974316,
+        "n": 310
+      }
+    },
+    {
+      "group_value": "costruction_tools_garden",
+      "n": 186,
+      "n_late": 10,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "costruction_tools_tools",
+      "n": 94,
+      "n_late": 5,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "diapers_and_hygiene",
+      "n": 25,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "drinks",
+      "n": 282,
+      "n_late": 15,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "dvds_blu_ray",
+      "n": 55,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "electronics",
+      "n": 2483,
+      "n_late": 190,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashio_female_clothing",
+      "n": 35,
+      "n_late": 2,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_bags_accessories",
+      "n": 1803,
+      "n_late": 100,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_childrens_clothes",
+      "n": 7,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_male_clothing",
+      "n": 105,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_shoes",
+      "n": 229,
+      "n_late": 10,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_sport",
+      "n": 25,
+      "n_late": 1,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fashion_underwear_beach",
+      "n": 116,
+      "n_late": 11,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "fixed_telephony",
+      "n": 209,
+      "n_late": 9,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "flowers",
+      "n": 28,
+      "n_late": 1,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "food",
+      "n": 432,
+      "n_late": 30,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "food_drink",
+      "n": 219,
+      "n_late": 8,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "furniture_bedroom",
+      "n": 90,
+      "n_late": 6,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "furniture_decor",
+      "n": 6142,
+      "n_late": 439,
+      "ols_late_slope": {
+        "est": -0.2835535824901921,
+        "n": 249,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.028881339913070205,
+        "n": 2077,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.360617789806316,
+        "se": 0.10308781377748341,
+        "bias": 0.2146856767816242,
+        "lo": -0.7448678340973354,
+        "hi": 0.023632254484703463,
+        "n": 671
+      }
+    },
+    {
+      "group_value": "furniture_living_room",
+      "n": 404,
+      "n_late": 29,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "furniture_mattress_and_upholstery",
+      "n": 37,
+      "n_late": 5,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "garden_tools",
+      "n": 3381,
+      "n_late": 221,
+      "ols_late_slope": {
+        "est": -0.40144211293850796,
+        "n": 129,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.03318381753940987,
+        "n": 1100,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.6525012644707358,
+        "se": 0.13249827393115748,
+        "bias": 0.21346360022237676,
+        "lo": -1.083905858976402,
+        "hi": -0.22109666996506955,
+        "n": 393
+      }
+    },
+    {
+      "group_value": "health_beauty",
+      "n": 8567,
+      "n_late": 633,
+      "ols_late_slope": {
+        "est": -0.3518079392952819,
+        "n": 360,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.020108317062880757,
+        "n": 2829,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.4104484613891122,
+        "se": 0.07760411289594214,
+        "bias": 0.21818464361453258,
+        "lo": -0.7562805115670239,
+        "hi": -0.06461641121120038,
+        "n": 977
+      }
+    },
+    {
+      "group_value": "home_appliances",
+      "n": 744,
+      "n_late": 33,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "home_appliances_2",
+      "n": 226,
+      "n_late": 14,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "home_comfort_2",
+      "n": 21,
+      "n_late": 3,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "home_confort",
+      "n": 368,
+      "n_late": 35,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "home_construction",
+      "n": 470,
+      "n_late": 29,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "housewares",
+      "n": 5646,
+      "n_late": 300,
+      "ols_late_slope": {
+        "est": -0.35141896093617514,
+        "n": 178,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.00470691597699006,
+        "n": 2013,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.3879262384376856,
+        "se": 0.12140752745970414,
+        "bias": 0.2135449795143837,
+        "lo": -0.8011689731204934,
+        "hi": 0.025316496245122277,
+        "n": 627
+      }
+    },
+    {
+      "group_value": "industry_commerce_and_business",
+      "n": 227,
+      "n_late": 15,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "kitchen_dining_laundry_garden_furniture",
+      "n": 235,
+      "n_late": 11,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "la_cuisine",
+      "n": 12,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "luggage_accessories",
+      "n": 1008,
+      "n_late": 42,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "market_place",
+      "n": 266,
+      "n_late": 11,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "music",
+      "n": 36,
+      "n_late": 2,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "musical_instruments",
+      "n": 602,
+      "n_late": 46,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "office_furniture",
+      "n": 1241,
+      "n_late": 99,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "party_supplies",
+      "n": 37,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "perfumery",
+      "n": 3059,
+      "n_late": 200,
+      "ols_late_slope": {
+        "est": -0.30639324487334146,
+        "n": 112,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.008402971243971886,
+        "n": 963,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.519438840348689,
+        "se": 0.16034073395675932,
+        "bias": 0.219204985419052,
+        "lo": -1.0023901253101475,
+        "hi": -0.03648755538723064,
+        "n": 283
+      }
+    },
+    {
+      "group_value": "pet_shop",
+      "n": 1674,
+      "n_late": 83,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "security_and_services",
+      "n": 2,
+      "n_late": 0,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "signaling_and_security",
+      "n": 136,
+      "n_late": 5,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "small_appliances",
+      "n": 601,
+      "n_late": 28,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "small_appliances_home_oven_and_coffee",
+      "n": 72,
+      "n_late": 4,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "sports_leisure",
+      "n": 7448,
+      "n_late": 486,
+      "ols_late_slope": {
+        "est": -0.31754298189757124,
+        "n": 254,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.023158173066329727,
+        "n": 2500,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.5368185822596383,
+        "se": 0.10785626808040125,
+        "bias": 0.2197081830369572,
+        "lo": -0.9339345446427476,
+        "hi": -0.13970261987652893,
+        "n": 758
+      }
+    },
+    {
+      "group_value": "stationery",
+      "n": 2231,
+      "n_late": 146,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "tablets_printing_image",
+      "n": 76,
+      "n_late": 3,
+      "note": "too few late orders"
+    },
+    {
+      "group_value": "telephony",
+      "n": 4049,
+      "n_late": 287,
+      "ols_late_slope": {
+        "est": -0.32958444529165104,
+        "n": 177,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.04296546865261807,
+        "n": 1520,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.4101096657844073,
+        "se": 0.11802299214630783,
+        "bias": 0.2142776914250923,
+        "lo": -0.8185179794630111,
+        "hi": -0.001701352105803411,
+        "n": 499
+      }
+    },
+    {
+      "group_value": "toys",
+      "n": 3757,
+      "n_late": 232,
+      "ols_late_slope": {
+        "est": -0.1805237191650852,
+        "n": 116,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.04931105314300361,
+        "n": 1214,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.34413338208599514,
+        "se": 0.16716589588302974,
+        "bias": 0.21196751190417468,
+        "lo": -0.8310878467544972,
+        "hi": 0.14282108258250692,
+        "n": 342
+      }
+    },
+    {
+      "group_value": "watches_gifts",
+      "n": 5436,
+      "n_late": 395,
+      "ols_late_slope": {
+        "est": -0.38025347383888564,
+        "n": 236,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.018308139010483858,
+        "n": 1761,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.35696361199017057,
+        "se": 0.10664173337624457,
+        "bias": 0.22296876787073133,
+        "lo": -0.7553424247155909,
+        "hi": 0.04141520073524968,
+        "n": 620
+      }
+    },
+    {
+      "group_value": null,
+      "n": 1369,
+      "n_late": 97,
+      "note": "too few late orders"
+    }
+  ],
+  "by_distance_band": [
+    {
+      "group_value": "300-800",
+      "n": 39954,
+      "n_late": 2772,
+      "ols_late_slope": {
+        "est": -0.2975834912818175,
+        "n": 1492,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.034310548732297795,
+        "n": 11709,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.3942181501952884,
+        "se": 0.043149831814762264,
+        "bias": 0.2168289462773827,
+        "lo": -0.682022253835529,
+        "hi": -0.10641404655504777,
+        "n": 3921
+      }
+    },
+    {
+      "group_value": "800-1500",
+      "n": 14850,
+      "n_late": 1102,
+      "ols_late_slope": {
+        "est": -0.33544301710716595,
+        "n": 588,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.031284094874755045,
+        "n": 3874,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.4840142918896192,
+        "se": 0.06833578988368613,
+        "bias": 0.21272852589420158,
+        "lo": -0.8091451896245967,
+        "hi": -0.15888339415464164,
+        "n": 1463
+      }
+    },
+    {
+      "group_value": "<300",
+      "n": 30661,
+      "n_late": 1459,
+      "ols_late_slope": {
+        "est": -0.3686281488792275,
+        "n": 1013,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.015881767578134795,
+        "n": 14496,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.458096803817891,
+        "se": 0.04711917912368797,
+        "bias": 0.2141078874665621,
+        "lo": -0.7497088439650271,
+        "hi": -0.16648476367075482,
+        "n": 4169
+      }
+    },
+    {
+      "group_value": ">=1500",
+      "n": 8628,
+      "n_late": 991,
+      "ols_late_slope": {
+        "est": -0.2721169762736806,
+        "n": 469,
+        "window": "days 1..7"
+      },
+      "ols_ontime_slope": {
+        "est": -0.030037736541320362,
+        "n": 2071,
+        "window": "days -10..0"
+      },
+      "kink_h5": {
+        "est": -0.288145892526522,
+        "se": 0.07840324943116633,
+        "bias": 0.21217937035182988,
+        "lo": -0.6292871320706317,
+        "hi": 0.052995347017587735,
+        "n": 952
+      }
+    },
+    {
+      "group_value": null,
+      "n": 1731,
+      "n_late": 57,
+      "note": "too few late orders"
+    }
+  ]
+}

@@ -1,0 +1,2220 @@
+{
+  "overall": [
+    {
+      "k": 0,
+      "mean_pred_score": 4.155879529136725,
+      "mean_pred_score_cap7": 4.162109834058795,
+      "exp_days_late": 0.7004299549173485,
+      "late_share": 0.06659083319418935
+    },
+    {
+      "k": 1,
+      "mean_pred_score": 4.175120567459374,
+      "mean_pred_score_cap7": 4.18067364450457,
+      "exp_days_late": 0.6338391217231591,
+      "late_share": 0.05803347804307898
+    },
+    {
+      "k": 2,
+      "mean_pred_score": 4.191622412222135,
+      "mean_pred_score_cap7": 4.1965912732141195,
+      "exp_days_late": 0.5758056436800801,
+      "late_share": 0.052439889797962935
+    },
+    {
+      "k": 3,
+      "mean_pred_score": 4.20598332848425,
+      "mean_pred_score_cap7": 4.210571069984735,
+      "exp_days_late": 0.5233657538821173,
+      "late_share": 0.04726373351143764
+    },
+    {
+      "k": 4,
+      "mean_pred_score": 4.218498879262789,
+      "mean_pred_score_cap7": 4.222618776449518,
+      "exp_days_late": 0.47610202037067956,
+      "late_share": 0.04271372516279846
+    },
+    {
+      "k": 5,
+      "mean_pred_score": 4.229633666984783,
+      "mean_pred_score_cap7": 4.233474041508624,
+      "exp_days_late": 0.43338829520788114,
+      "late_share": 0.03818458841208883
+    },
+    {
+      "k": 6,
+      "mean_pred_score": 4.239129408915982,
+      "mean_pred_score_cap7": 4.24246368723801,
+      "exp_days_late": 0.3952037067957923,
+      "late_share": 0.03393721823342795
+    },
+    {
+      "k": 7,
+      "mean_pred_score": 4.24496569314267,
+      "mean_pred_score_cap7": 4.247896390024561,
+      "exp_days_late": 0.3612664885623643,
+      "late_share": 0.029021956921021875
+    }
+  ],
+  "by_state": [
+    {
+      "customer_state": "AC",
+      "high_late_month": false,
+      "n": 70,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AC",
+      "high_late_month": true,
+      "n": 10,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AL",
+      "high_late_month": false,
+      "n": 315,
+      "late_share_k0": 0.1873015873015873,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 36.914229544200424,
+          "uncapped": 36.22930858860185
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 40.34375250566935,
+          "uncapped": 43.54616645256559
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 38.77167757619348,
+          "uncapped": 38.87798698295386
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 33.11934077842871,
+          "uncapped": 37.612104968737455
+        }
+      ]
+    },
+    {
+      "customer_state": "AL",
+      "high_late_month": true,
+      "n": 79,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AM",
+      "high_late_month": false,
+      "n": 118,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AM",
+      "high_late_month": true,
+      "n": 26,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AP",
+      "high_late_month": false,
+      "n": 55,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "AP",
+      "high_late_month": true,
+      "n": 11,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "BA",
+      "high_late_month": false,
+      "n": 2545,
+      "late_share_k0": 0.09233791748526522,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 20.500052636936772,
+          "uncapped": 21.744225084946223
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 18.629805213051576,
+          "uncapped": 19.51004169526538
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 17.13860698418479,
+          "uncapped": 17.99140376278885
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 15.722847810290652,
+          "uncapped": 16.547855986369875
+        }
+      ]
+    },
+    {
+      "customer_state": "BA",
+      "high_late_month": true,
+      "n": 684,
+      "late_share_k0": 0.21783625730994152,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 44.40238645017036,
+          "uncapped": 45.77267660812634
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 37.401357222940135,
+          "uncapped": 40.72200690908146
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 36.332358196871525,
+          "uncapped": 37.32896205389746
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 33.86224084502976,
+          "uncapped": 36.79039009341744
+        }
+      ]
+    },
+    {
+      "customer_state": "CE",
+      "high_late_month": false,
+      "n": 994,
+      "late_share_k0": 0.06841046277665996,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 9.501273786692188,
+          "uncapped": 11.02876681331022
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 6.9176601272875615,
+          "uncapped": 7.259175177129151
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 6.62416579735936,
+          "uncapped": 6.784825928638938
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 8.002764515799399,
+          "uncapped": 8.822245358137693
+        }
+      ]
+    },
+    {
+      "customer_state": "CE",
+      "high_late_month": true,
+      "n": 279,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "DF",
+      "high_late_month": false,
+      "n": 1598,
+      "late_share_k0": 0.03316645807259074,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 13.698357748689993,
+          "uncapped": 14.294370175090165
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 10.590857750009341,
+          "uncapped": 10.568809008794311
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 13.365770703932078,
+          "uncapped": 13.023605666682592
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 7.489346983358125,
+          "uncapped": 7.93691899837512
+        }
+      ]
+    },
+    {
+      "customer_state": "DF",
+      "high_late_month": true,
+      "n": 472,
+      "late_share_k0": 0.13771186440677965,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 40.93243118750589,
+          "uncapped": 44.73167195683736
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 33.12856968764155,
+          "uncapped": 34.60112565491258
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 31.38118548246638,
+          "uncapped": 31.779903466204296
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 24.657582353365015,
+          "uncapped": 24.722148246203446
+        }
+      ]
+    },
+    {
+      "customer_state": "ES",
+      "high_late_month": false,
+      "n": 1527,
+      "late_share_k0": 0.06483300589390963,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 16.76889597127751,
+          "uncapped": 17.477073061931137
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 17.800784499359068,
+          "uncapped": 18.383066659152902
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 14.766917949687652,
+          "uncapped": 14.898850818229725
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 14.51622324145152,
+          "uncapped": 14.892603093971779
+        }
+      ]
+    },
+    {
+      "customer_state": "ES",
+      "high_late_month": true,
+      "n": 442,
+      "late_share_k0": 0.2398190045248869,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 48.968325186895534,
+          "uncapped": 50.69543245243402
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 42.15355511289643,
+          "uncapped": 45.89441908935443
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 39.75079991163044,
+          "uncapped": 38.80396877259962
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 45.93986032406727,
+          "uncapped": 46.25388302769462
+        }
+      ]
+    },
+    {
+      "customer_state": "GO",
+      "high_late_month": false,
+      "n": 1512,
+      "late_share_k0": 0.037037037037037035,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 11.330312318031943,
+          "uncapped": 11.926383848584798
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 8.714737917815185,
+          "uncapped": 8.735688728508606
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 5.843272147973977,
+          "uncapped": 6.323983092196173
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 4.9090634923159016,
+          "uncapped": 4.942695364462679
+        }
+      ]
+    },
+    {
+      "customer_state": "GO",
+      "high_late_month": true,
+      "n": 434,
+      "late_share_k0": 0.15668202764976957,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 35.73100400704021,
+          "uncapped": 36.20702914292906
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 33.17241705530716,
+          "uncapped": 34.76372849411247
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 34.118585371796684,
+          "uncapped": 36.42367937258584
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 30.303830552566247,
+          "uncapped": 32.08976495945759
+        }
+      ]
+    },
+    {
+      "customer_state": "MA",
+      "high_late_month": false,
+      "n": 557,
+      "late_share_k0": 0.09515260323159784,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 23.5716857705075,
+          "uncapped": 24.721369567048512
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 21.2581717908904,
+          "uncapped": 21.88780918484401
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 21.4433875904394,
+          "uncapped": 21.449326981318073
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 16.91776339962736,
+          "uncapped": 17.90854035748879
+        }
+      ]
+    },
+    {
+      "customer_state": "MA",
+      "high_late_month": true,
+      "n": 155,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "MG",
+      "high_late_month": false,
+      "n": 8740,
+      "late_share_k0": 0.02391304347826087,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 9.396650297556874,
+          "uncapped": 9.570219005137659
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 6.980172923096717,
+          "uncapped": 7.144311192710084
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 5.096036787898051,
+          "uncapped": 5.181508371187249
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 3.9898387582875117,
+          "uncapped": 4.086402830150604
+        }
+      ]
+    },
+    {
+      "customer_state": "MG",
+      "high_late_month": true,
+      "n": 2545,
+      "late_share_k0": 0.11630648330058939,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 31.78613923714213,
+          "uncapped": 32.6666970776186
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 27.17208364439827,
+          "uncapped": 28.14998525072987
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 24.45871382955378,
+          "uncapped": 24.801286884712503
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 22.1886886954632,
+          "uncapped": 23.667199156648167
+        }
+      ]
+    },
+    {
+      "customer_state": "MS",
+      "high_late_month": false,
+      "n": 534,
+      "late_share_k0": 0.052434456928838954,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 18.44246108834735,
+          "uncapped": 19.37767622539699
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 12.644935025059034,
+          "uncapped": 12.93516348758672
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 10.838234308616634,
+          "uncapped": 10.9664383675101
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 8.865488342608252,
+          "uncapped": 8.978400658091523
+        }
+      ]
+    },
+    {
+      "customer_state": "MS",
+      "high_late_month": true,
+      "n": 165,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "MT",
+      "high_late_month": false,
+      "n": 688,
+      "late_share_k0": 0.03197674418604651,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 6.187277664950308,
+          "uncapped": 6.052786090162243
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 5.518779298212095,
+          "uncapped": 6.219088259443062
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 2.6620265519410324,
+          "uncapped": 3.526916654172929
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": -0.22082730179828758,
+          "uncapped": 0.08727500845751024
+        }
+      ]
+    },
+    {
+      "customer_state": "MT",
+      "high_late_month": true,
+      "n": 191,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "PA",
+      "high_late_month": false,
+      "n": 744,
+      "late_share_k0": 0.06989247311827956,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 14.488933457268871,
+          "uncapped": 14.9044051783358
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 12.671729083227667,
+          "uncapped": 14.931283555285724
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 11.468147833184617,
+          "uncapped": 11.195069567706994
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 11.754685147812083,
+          "uncapped": 12.433782040520924
+        }
+      ]
+    },
+    {
+      "customer_state": "PA",
+      "high_late_month": true,
+      "n": 189,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "PB",
+      "high_late_month": false,
+      "n": 411,
+      "late_share_k0": 0.0948905109489051,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 15.832927879311676,
+          "uncapped": 15.172326921438106
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 23.935241031981747,
+          "uncapped": 24.77758103969041
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 18.060859029628062,
+          "uncapped": 18.100905662370437
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 11.613524520986296,
+          "uncapped": 13.075999579217346
+        }
+      ]
+    },
+    {
+      "customer_state": "PB",
+      "high_late_month": true,
+      "n": 101,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "PE",
+      "high_late_month": false,
+      "n": 1232,
+      "late_share_k0": 0.08116883116883117,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 14.44014690862172,
+          "uncapped": 14.372888400655093
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 13.712180658262518,
+          "uncapped": 14.858506695373919
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 11.361410433149643,
+          "uncapped": 11.573423427224228
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 12.066849834567073,
+          "uncapped": 12.825985687404007
+        }
+      ]
+    },
+    {
+      "customer_state": "PE",
+      "high_late_month": true,
+      "n": 347,
+      "late_share_k0": 0.14121037463976946,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 19.830001219228066,
+          "uncapped": 20.85373120064693
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 15.95128626021669,
+          "uncapped": 19.055484115506616
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 13.209245960566385,
+          "uncapped": 15.002606153255549
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 16.1731077629792,
+          "uncapped": 17.02627153793479
+        }
+      ]
+    },
+    {
+      "customer_state": "PI",
+      "high_late_month": false,
+      "n": 375,
+      "late_share_k0": 0.09066666666666667,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 20.032353634279687,
+          "uncapped": 20.57733071276413
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 16.65815577590024,
+          "uncapped": 18.508718160171078
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 16.459001946377505,
+          "uncapped": 15.93913664561164
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 12.148364142154477,
+          "uncapped": 13.601885720729179
+        }
+      ]
+    },
+    {
+      "customer_state": "PI",
+      "high_late_month": true,
+      "n": 96,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "PR",
+      "high_late_month": false,
+      "n": 3836,
+      "late_share_k0": 0.021897810218978103,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 9.578978742194266,
+          "uncapped": 9.790667476059056
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 6.865351949532972,
+          "uncapped": 7.2202770120162185
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 5.57913997449333,
+          "uncapped": 5.442797919207543
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 4.718580031397579,
+          "uncapped": 4.958737811053382
+        }
+      ]
+    },
+    {
+      "customer_state": "PR",
+      "high_late_month": true,
+      "n": 1064,
+      "late_share_k0": 0.10338345864661654,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 30.640987851354495,
+          "uncapped": 31.871018904676696
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 25.597226761886915,
+          "uncapped": 26.413614557449172
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 19.48412192857507,
+          "uncapped": 20.121563535027143
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 17.492324293583827,
+          "uncapped": 18.36264917279884
+        }
+      ]
+    },
+    {
+      "customer_state": "RJ",
+      "high_late_month": false,
+      "n": 9490,
+      "late_share_k0": 0.06480505795574289,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 14.832176814804754,
+          "uncapped": 15.50355067142739
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 12.229941962848656,
+          "uncapped": 12.885400205156827
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 11.226087221337444,
+          "uncapped": 11.486158942259905
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 9.107670602233497,
+          "uncapped": 9.533606450975007
+        }
+      ]
+    },
+    {
+      "customer_state": "RJ",
+      "high_late_month": true,
+      "n": 2721,
+      "late_share_k0": 0.3090775450202132,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 39.14770578495119,
+          "uncapped": 41.666516634973675
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 40.70005420160028,
+          "uncapped": 43.54532676070866
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 38.19971369005826,
+          "uncapped": 40.42714853128571
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 35.93703051628738,
+          "uncapped": 38.16664931656844
+        }
+      ]
+    },
+    {
+      "customer_state": "RN",
+      "high_late_month": false,
+      "n": 369,
+      "late_share_k0": 0.07046070460704607,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 12.298562568356708,
+          "uncapped": 13.283619427687299
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 13.364883008326167,
+          "uncapped": 13.914314882224943
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 9.117100822805035,
+          "uncapped": 9.617571108297085
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 10.200051623925788,
+          "uncapped": 8.646114202274013
+        }
+      ]
+    },
+    {
+      "customer_state": "RN",
+      "high_late_month": true,
+      "n": 102,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "RO",
+      "high_late_month": false,
+      "n": 199,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "RO",
+      "high_late_month": true,
+      "n": 43,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "RR",
+      "high_late_month": false,
+      "n": 31,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "RR",
+      "high_late_month": true,
+      "n": 10,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "RS",
+      "high_late_month": false,
+      "n": 4152,
+      "late_share_k0": 0.03468208092485549,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 8.806717900567307,
+          "uncapped": 8.77240243234123
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 7.696848031347514,
+          "uncapped": 8.034414664425782
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 5.625961663075607,
+          "uncapped": 6.312143924740887
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 5.246028939817293,
+          "uncapped": 5.7301535098792655
+        }
+      ]
+    },
+    {
+      "customer_state": "RS",
+      "high_late_month": true,
+      "n": 1174,
+      "late_share_k0": 0.15076660988074958,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 29.063300872978814,
+          "uncapped": 31.717600582516603
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 26.47701096265198,
+          "uncapped": 26.276561714868585
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 23.950533673187557,
+          "uncapped": 24.685038379919533
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 20.504563429724065,
+          "uncapped": 22.14829227691162
+        }
+      ]
+    },
+    {
+      "customer_state": "SC",
+      "high_late_month": false,
+      "n": 2737,
+      "late_share_k0": 0.04895871392035075,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 14.999866156879982,
+          "uncapped": 15.435729489535532
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 12.06855986953137,
+          "uncapped": 12.366319408449122
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 10.052821958138836,
+          "uncapped": 10.308892103938483
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 10.402805038599361,
+          "uncapped": 10.492722699444457
+        }
+      ]
+    },
+    {
+      "customer_state": "SC",
+      "high_late_month": true,
+      "n": 782,
+      "late_share_k0": 0.1918158567774936,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 45.343331649776445,
+          "uncapped": 47.75961970625487
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 41.2357665725156,
+          "uncapped": 42.88663758025679
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 39.37723208719923,
+          "uncapped": 39.37742818888212
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 36.190443839631214,
+          "uncapped": 38.071556190418576
+        }
+      ]
+    },
+    {
+      "customer_state": "SE",
+      "high_late_month": false,
+      "n": 276,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "SE",
+      "high_late_month": true,
+      "n": 58,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "SP",
+      "high_late_month": false,
+      "n": 31811,
+      "late_share_k0": 0.035333689604224956,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 16.776711323805316,
+          "uncapped": 17.17055447664695
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 13.93164287634896,
+          "uncapped": 14.079219289013345
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 11.52654818855492,
+          "uncapped": 11.748746294660606
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 9.46230005876103,
+          "uncapped": 9.585852601740719
+        }
+      ]
+    },
+    {
+      "customer_state": "SP",
+      "high_late_month": true,
+      "n": 8455,
+      "late_share_k0": 0.07829686575990538,
+      "stars_saved_per_1000": [
+        {
+          "k": 0,
+          "to_k": 1,
+          "cap7": 27.876964127008463,
+          "uncapped": 28.801878395293024
+        },
+        {
+          "k": 1,
+          "to_k": 2,
+          "cap7": 24.403526425505362,
+          "uncapped": 25.13213921781343
+        },
+        {
+          "k": 2,
+          "to_k": 3,
+          "cap7": 22.016424839624626,
+          "uncapped": 22.541639518267154
+        },
+        {
+          "k": 3,
+          "to_k": 4,
+          "cap7": 17.6320827441101,
+          "uncapped": 17.95800308897011
+        }
+      ]
+    },
+    {
+      "customer_state": "TO",
+      "high_late_month": false,
+      "n": 216,
+      "note": "too few orders"
+    },
+    {
+      "customer_state": "TO",
+      "high_late_month": true,
+      "n": 57,
+      "note": "too few orders"
+    }
+  ],
+  "breakeven": {
+    "k_from": 0,
+    "k_to": 1,
+    "min_state_n": 300,
+    "note": "B is a break-even threshold computed from the labelled assumption_band, not a measured number: never present it as measured. c is the illustrative share of sales lost per extra promised day; stars_saved_per_order_cap7 is the measured part, from mean_pred_score_cap7 going from k = 0 to k = 1.",
+    "rows": [
+      {
+        "customer_state": "AC",
+        "high_late_month": false,
+        "n": 70,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AC",
+        "high_late_month": true,
+        "n": 10,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AL",
+        "high_late_month": false,
+        "n": 315,
+        "stars_saved_per_order_cap7": 0.03691422954420043,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 13.54491225128535,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 13.54 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 27.0898245025707,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 27.09 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 39.28024552872752,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 39.28 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 54.1796490051414,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 54.18 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "AL",
+        "high_late_month": true,
+        "n": 79,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AM",
+        "high_late_month": false,
+        "n": 118,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AM",
+        "high_late_month": true,
+        "n": 26,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AP",
+        "high_late_month": false,
+        "n": 55,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "AP",
+        "high_late_month": true,
+        "n": 11,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "BA",
+        "high_late_month": false,
+        "n": 2545,
+        "stars_saved_per_order_cap7": 0.020500052636936772,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 24.390181276857085,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 24.39 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 48.78036255371417,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 48.78 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 70.73152570288556,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 70.73 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 97.56072510742834,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 97.56 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "BA",
+        "high_late_month": true,
+        "n": 684,
+        "stars_saved_per_order_cap7": 0.04440238645017036,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 11.26065601363824,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 11.26 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 22.52131202727648,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 22.52 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 32.6559024395509,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 32.66 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 45.04262405455296,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 45.04 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "CE",
+        "high_late_month": false,
+        "n": 994,
+        "stars_saved_per_order_cap7": 0.009501273786692188,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 52.62452290347819,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 52.62 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 105.24904580695637,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 105.25 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 152.61111642008677,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 152.61 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 210.49809161391275,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 210.50 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "CE",
+        "high_late_month": true,
+        "n": 279,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "DF",
+        "high_late_month": false,
+        "n": 1598,
+        "stars_saved_per_order_cap7": 0.013698357748689993,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 36.50072579304743,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 36.50 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 73.00145158609486,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 73.00 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 105.85210479983756,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 105.85 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 146.00290317218972,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 146.00 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "DF",
+        "high_late_month": true,
+        "n": 472,
+        "stars_saved_per_order_cap7": 0.04093243118750589,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 12.21525293011715,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 12.22 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 24.4305058602343,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 24.43 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 35.42423349733974,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 35.42 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 48.8610117204686,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 48.86 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "ES",
+        "high_late_month": false,
+        "n": 1527,
+        "stars_saved_per_order_cap7": 0.01676889597127751,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 29.81710906051428,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 29.82 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 59.63421812102856,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 59.63 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 86.46961627549142,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 86.47 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 119.26843624205712,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 119.27 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "ES",
+        "high_late_month": true,
+        "n": 442,
+        "stars_saved_per_order_cap7": 0.048968325186895534,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 10.210682070331568,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 10.21 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 20.421364140663137,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 20.42 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 29.610978003961552,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 29.61 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 40.84272828132627,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 40.84 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "GO",
+        "high_late_month": false,
+        "n": 1512,
+        "stars_saved_per_order_cap7": 0.011330312318031943,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 44.129410202070154,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 44.13 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 88.25882040414031,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 88.26 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 127.97528958600347,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 127.98 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 176.51764080828062,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 176.52 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "GO",
+        "high_late_month": true,
+        "n": 434,
+        "stars_saved_per_order_cap7": 0.03573100400704021,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 13.99344949561124,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 13.99 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 27.98689899122248,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 27.99 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 40.58100353727259,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 40.58 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 55.97379798244496,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 55.97 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MA",
+        "high_late_month": false,
+        "n": 557,
+        "stars_saved_per_order_cap7": 0.0235716857705075,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 21.211889759093584,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 21.21 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 42.42377951818717,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 42.42 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 61.5144803013714,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 61.51 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 84.84755903637434,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 84.85 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MA",
+        "high_late_month": true,
+        "n": 155,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "MG",
+        "high_late_month": false,
+        "n": 8740,
+        "stars_saved_per_order_cap7": 0.009396650297556874,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 53.21045097634418,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 53.21 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 106.42090195268835,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 106.42 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 154.31030783139815,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 154.31 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 212.8418039053767,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 212.84 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MG",
+        "high_late_month": true,
+        "n": 2545,
+        "stars_saved_per_order_cap7": 0.03178613923714213,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 15.730126778522054,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 15.73 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 31.46025355704411,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 31.46 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 45.61736765771396,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 45.62 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 62.92050711408822,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 62.92 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MS",
+        "high_late_month": false,
+        "n": 534,
+        "stars_saved_per_order_cap7": 0.01844246108834735,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 27.111349055030352,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 27.11 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 54.222698110060705,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 54.22 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 78.62291225958803,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 78.62 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 108.44539622012141,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 108.45 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MS",
+        "high_late_month": true,
+        "n": 165,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "MT",
+        "high_late_month": false,
+        "n": 688,
+        "stars_saved_per_order_cap7": 0.006187277664950308,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 80.81098458412495,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 80.81 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 161.6219691682499,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 161.62 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 234.3518552939624,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 234.35 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 323.2439383364998,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 323.24 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "MT",
+        "high_late_month": true,
+        "n": 191,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "PA",
+        "high_late_month": false,
+        "n": 744,
+        "stars_saved_per_order_cap7": 0.014488933457268871,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 34.509096302679055,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 34.51 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 69.01819260535811,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 69.02 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 100.07637927776926,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 100.08 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 138.03638521071622,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 138.04 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PA",
+        "high_late_month": true,
+        "n": 189,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "PB",
+        "high_late_month": false,
+        "n": 411,
+        "stars_saved_per_order_cap7": 0.015832927879311676,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 31.579756050890136,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 31.58 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 63.15951210178027,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 63.16 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 91.5812925475814,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 91.58 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 126.31902420356055,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 126.32 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PB",
+        "high_late_month": true,
+        "n": 101,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "PE",
+        "high_late_month": false,
+        "n": 1232,
+        "stars_saved_per_order_cap7": 0.01444014690862172,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 34.6256865088725,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 34.63 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 69.251373017745,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 69.25 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 100.41449087573025,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 100.41 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 138.50274603549,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 138.50 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PE",
+        "high_late_month": true,
+        "n": 347,
+        "stars_saved_per_order_cap7": 0.019830001219228066,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 25.21432018446763,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 25.21 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 50.42864036893526,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 50.43 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 73.12152853495614,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 73.12 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 100.85728073787052,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 100.86 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PI",
+        "high_late_month": false,
+        "n": 375,
+        "stars_saved_per_order_cap7": 0.020032353634279687,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 24.959623273841967,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 24.96 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 49.91924654768393,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 49.92 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 72.38290749414172,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 72.38 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 99.83849309536787,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 99.84 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PI",
+        "high_late_month": true,
+        "n": 96,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "PR",
+        "high_late_month": false,
+        "n": 3836,
+        "stars_saved_per_order_cap7": 0.009578978742194266,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 52.197631235734896,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 52.20 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 104.39526247146979,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 104.40 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 151.37313058363122,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 151.37 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 208.79052494293958,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 208.79 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "PR",
+        "high_late_month": true,
+        "n": 1064,
+        "stars_saved_per_order_cap7": 0.030640987851354495,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 16.31801175685324,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 16.32 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 32.63602351370648,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 32.64 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 47.3222340948744,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 47.32 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 65.27204702741297,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 65.27 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "RJ",
+        "high_late_month": false,
+        "n": 9490,
+        "stars_saved_per_order_cap7": 0.014832176814804754,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 33.710493492831375,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 33.71 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 67.42098698566275,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 67.42 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 97.76043112921099,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 97.76 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 134.8419739713255,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 134.84 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "RJ",
+        "high_late_month": true,
+        "n": 2721,
+        "stars_saved_per_order_cap7": 0.03914770578495119,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 12.772140537344221,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 12.77 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 25.544281074688442,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 25.54 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 37.039207558298244,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 37.04 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 51.088562149376884,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 51.09 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "RN",
+        "high_late_month": false,
+        "n": 369,
+        "stars_saved_per_order_cap7": 0.012298562568356708,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 40.65515764309424,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 40.66 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 81.31031528618848,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 81.31 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 117.89995716497333,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 117.90 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 162.62063057237697,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 162.62 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "RN",
+        "high_late_month": true,
+        "n": 102,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "RO",
+        "high_late_month": false,
+        "n": 199,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "RO",
+        "high_late_month": true,
+        "n": 43,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "RR",
+        "high_late_month": false,
+        "n": 31,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "RR",
+        "high_late_month": true,
+        "n": 10,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "RS",
+        "high_late_month": false,
+        "n": 4152,
+        "stars_saved_per_order_cap7": 0.008806717900567307,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 56.77484003067604,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 56.77 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 113.54968006135208,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 113.55 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 164.64703608896053,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 164.65 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 227.09936012270416,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 227.10 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "RS",
+        "high_late_month": true,
+        "n": 1174,
+        "stars_saved_per_order_cap7": 0.029063300872978814,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 17.203826990789878,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 17.20 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 34.407653981579756,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 34.41 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 49.89109827329066,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 49.89 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 68.81530796315951,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 68.82 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "SC",
+        "high_late_month": false,
+        "n": 2737,
+        "stars_saved_per_order_cap7": 0.014999866156879982,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 33.33363076514288,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 33.33 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 66.66726153028576,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 66.67 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 96.66752921891435,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 96.67 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 133.3345230605715,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 133.33 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "SC",
+        "high_late_month": true,
+        "n": 782,
+        "stars_saved_per_order_cap7": 0.04534333164977644,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 11.0269797522138,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 11.03 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 22.0539595044276,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 22.05 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 31.978241281420026,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 31.98 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 44.1079190088552,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 44.11 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "SE",
+        "high_late_month": false,
+        "n": 276,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "SE",
+        "high_late_month": true,
+        "n": 58,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "SP",
+        "high_late_month": false,
+        "n": 31811,
+        "stars_saved_per_order_cap7": 0.016776711323805316,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 29.80321889967344,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 29.80 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 59.60643779934688,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 59.61 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 86.42933480905299,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 86.43 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 119.21287559869376,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 119.21 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "SP",
+        "high_late_month": true,
+        "n": 8455,
+        "stars_saved_per_order_cap7": 0.027876964127008463,
+        "by_assumption": [
+          {
+            "c": 0.005,
+            "breakeven_pct_of_sales": 17.935955928413932,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 17.94 % of sales"
+          },
+          {
+            "c": 0.01,
+            "breakeven_pct_of_sales": 35.871911856827865,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 35.87 % of sales"
+          },
+          {
+            "c": 0.0145,
+            "breakeven_pct_of_sales": 52.01427219240041,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 52.01 % of sales"
+          },
+          {
+            "c": 0.02,
+            "breakeven_pct_of_sales": 71.74382371365573,
+            "sentence": "one more promised day pays only if one star of average review is worth more than 71.74 % of sales"
+          }
+        ]
+      },
+      {
+        "customer_state": "TO",
+        "high_late_month": false,
+        "n": 216,
+        "note": "too few orders"
+      },
+      {
+        "customer_state": "TO",
+        "high_late_month": true,
+        "n": 57,
+        "note": "too few orders"
+      }
+    ]
+  },
+  "assumption_band": {
+    "values": [
+      0.005,
+      0.01,
+      0.0145,
+      0.02
+    ],
+    "label": "US apparel retailer, 7-business-day baseline (Fisher, Gallino & Xu 2019); illustrative, not measured here"
+  },
+  "left_side": {
+    "slope_stars_per_day": -0.025268742144005832,
+    "window": "days_late in [-10, 0], OLS slope of review_score on days_late (order level)",
+    "note": "Padding buys almost no delight: arriving earlier than promised barely moves the review, unlike arriving late (contract D8)."
+  }
+}
